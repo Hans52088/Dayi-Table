@@ -7,11 +7,12 @@
 #若要增加可自行增加(此檔案內容可設定快速出字，可依個人喜好設定)
 #例如:你好嗎，字根為"ant lbg ob"，可以在此檔設定"alo"即出字"你好嗎")
 ---
-name:dayi4
-version:"20260227"
+name: dayi_rebuild
+version: "20260227"
+sort: by_weight
 #20260227已整理刪去重覆字碼
 #按字詞排序輸入original,以字詞頻排序輸入by_weight
-sort:by_weight
+
 #use_preset_vocabulary:true
 #max_phrase_length:7
 #min_phrase_weight:100
@@ -20,7 +21,7 @@ sort:by_weight
 方	.
 竹	/
 金	0
-言  1
+言	1
 牛	2
 目	3
 四	4
