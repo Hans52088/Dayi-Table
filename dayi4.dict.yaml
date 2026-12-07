@@ -7,7 +7,7 @@
 #若要增加可自行增加(此檔案內容可設定快速出字，可依個人喜好設定)
 #例如:你好嗎，字根為"ant lbg ob"，可以在此檔設定"alo"即出字"你好嗎")
 ---
-name: dayi_rebuild
+name: dayi4
 version: "20260227"
 sort: by_weight
 #20260227已整理刪去重覆字碼
